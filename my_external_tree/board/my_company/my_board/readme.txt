@@ -6,7 +6,7 @@ This is a x86_64 UEFI Linux boot demo in QEMU virt machine.
 Build
 =====
 
-    make qemu_x86_64_efi_defconfig
+    make qemu_x86_64_efi_f2fs_defconfig
     make
 
 Emulation
@@ -21,7 +21,7 @@ Run the emulation with:
         -bios output/images/OVMF.fd \
         -drive file=output/images/disk.img,format=raw \
         -netdev user,id=net0 \
-        -device virtio-net-pci,netdev=net0 # qemu_x86_64_efi_defconfig
+        -device virtio-net-pci,netdev=net0 # qemu_x86_64_efi_f2fs_defconfig
 
 Optionally add -smp N to emulate a SMP system with N CPUs.
 
