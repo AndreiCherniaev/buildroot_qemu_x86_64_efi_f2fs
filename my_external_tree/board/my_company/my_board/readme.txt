@@ -17,7 +17,7 @@ Run the emulation with:
     qemu-system-x86_64 \
         -M pc \
         -m 1024 \
-        -serial stdio \
+        -nographic \
         -bios output/images/OVMF.fd \
         -drive file=output/images/disk.img,format=raw \
         -netdev user,id=net0 \
